@@ -11,6 +11,17 @@ const commands = [
 ];
 
 for (const [cmd, args] of commands) {
-  const result = spawnSync(cmd, args, { stdio: "inherit", shell: process.platform === "win32" });
+  const executable =
+    process.platform === "win32" && cmd === "npm" && process.env.npm_execpath
+      ? process.execPath
+      : process.platform === "win32" && cmd === "npm"
+        ? "npm.cmd"
+        : cmd;
+  const finalArgs = executable === process.execPath && cmd === "npm" ? [process.env.npm_execpath, ...args] : args;
+  const result = spawnSync(executable, finalArgs, { stdio: "inherit" });
+  if (result.error) {
+    console.error(result.error.message);
+    process.exit(1);
+  }
   if (result.status !== 0) process.exit(result.status ?? 1);
 }

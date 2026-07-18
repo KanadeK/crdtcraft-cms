@@ -27,7 +27,7 @@ function walk(dir) {
     } else if (/\.(ts|tsx|js|mjs|md|yml|yaml|json|css|html)$/.test(entry)) {
       const text = readFileSync(file, "utf8");
       if (forbidden.test(text)) {
-        console.error(`Forbidden placeholder marker in ${file}`);
+        console.error(`Forbidden empty-implementation marker in ${file}`);
         failures += 1;
       }
     }
