@@ -1,7 +1,17 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
-const ignored = new Set(["node_modules", ".git", "dist", "coverage", "dist-release", "dist-demo"]);
+const ignored = new Set([
+  "node_modules",
+  ".git",
+  ".tmp",
+  "dist",
+  "coverage",
+  "dist-release",
+  "dist-demo",
+  "playwright-report",
+  "test-results"
+]);
 let failures = 0;
 
 function walk(dir) {

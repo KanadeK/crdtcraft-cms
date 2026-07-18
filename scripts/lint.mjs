@@ -4,7 +4,17 @@ import { join } from "node:path";
 const root = process.cwd();
 const markerWords = ["TO" + "DO", "FIX" + "ME", "Not" + "Implemented", "lorem " + "ipsum", "coming " + "soon"];
 const forbidden = new RegExp(`\\b(${markerWords.join("|")})\\b`, "i");
-const ignored = new Set(["node_modules", ".git", "dist", "coverage", "dist-release", "dist-demo"]);
+const ignored = new Set([
+  "node_modules",
+  ".git",
+  ".tmp",
+  "dist",
+  "coverage",
+  "dist-release",
+  "dist-demo",
+  "playwright-report",
+  "test-results"
+]);
 let failures = 0;
 
 function walk(dir) {
