@@ -11,5 +11,6 @@ test-results/
 *.local
 *.log
 *.tsbuildinfo
+.tmp/
 .DS_Store
 Thumbs.db

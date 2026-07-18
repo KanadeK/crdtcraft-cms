@@ -8,6 +8,7 @@ import {
   mergeDocumentUpdates,
   recordFieldEdit
 } from "../../src/core/crdt";
+import * as Y from "yjs";
 import { makeConflictScenarios, makeSampleSite } from "../../src/core/samples";
 
 it("merges two browser sessions into a deterministic site", () => {
@@ -25,4 +26,10 @@ it("merges two browser sessions into a deterministic site", () => {
   expect(materialized.content[0].summary).toBe("A concise merged summary written while offline.");
   expect(buildTimeline(merged)).toHaveLength(2);
   expect(buildFieldSources(merged)[site.content[0].id].summary).toBe("browser-b");
+});
+
+it("reports empty timelines for malformed external Yjs documents", () => {
+  const doc = new Y.Doc();
+  expect(buildTimeline(doc)).toEqual([]);
+  expect(buildFieldSources(doc)).toEqual({});
 });

@@ -39,12 +39,13 @@ export function exportJson(site: Site): ExportFile {
 export function exportAstroCollection(site: Site): ExportFile[] {
   return [
     {
-      path: "src/content/config.ts",
+      path: "src/content.config.ts",
       content: [
         "import { defineCollection, z } from 'astro:content';",
+        "import { glob } from 'astro/loaders';",
         "",
         "const content = defineCollection({",
-        "  type: 'content',",
+        "  loader: glob({ pattern: '**/*.md', base: './src/content/content' }),",
         "  schema: z.object({",
         "    title: z.string(),",
         "    summary: z.string(),",

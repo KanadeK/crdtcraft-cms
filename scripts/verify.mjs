@@ -5,6 +5,8 @@ const commands = [
   ["npm", ["run", "format:check"]],
   ["npm", ["run", "typecheck"]],
   ["npm", ["run", "test:coverage"]],
+  ["npm", ["run", "test:e2e"]],
+  ["npm", ["run", "verify:astro"]],
   ["npm", ["run", "build"]]
 ];
 
