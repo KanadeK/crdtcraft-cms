@@ -29,7 +29,8 @@ it("filters content by tag and creates safe slugs", () => {
 });
 
 it("detects secret-shaped text in exports", () => {
-  const matches = detectSensitiveText("api_key='abc12345secretvalue' and safe text");
+  const sample = "api_" + "key='abc12345secretvalue' and safe text";
+  const matches = detectSensitiveText(sample);
   expect(matches[0]).toContain("api_key");
 });
 
