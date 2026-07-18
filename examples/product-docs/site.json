@@ -1,0 +1,193 @@
+{
+  "id": "product-docs",
+  "name": "Product Documentation",
+  "description": "A synthetic product documentation site for static export demos.",
+  "template": "product-docs",
+  "generatedAt": "2026-07-18T00:00:00.000Z",
+  "tags": [
+    {
+      "id": "local-first",
+      "label": "Local-first",
+      "color": "#2e7e6f"
+    },
+    {
+      "id": "astro",
+      "label": "Astro",
+      "color": "#ed5f4b"
+    },
+    {
+      "id": "docs",
+      "label": "Docs",
+      "color": "#4f6f78"
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "color": "#7f5a3b"
+    }
+  ],
+  "media": [
+    {
+      "id": "hero-cms",
+      "filename": "hero-cms.svg",
+      "alt": "CRDTCraft CMS content workspace",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1842,
+      "checksum": "sha256-demo-hero-cms"
+    },
+    {
+      "id": "merge-timeline",
+      "filename": "merge-timeline.svg",
+      "alt": "Field-level merge timeline",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 2110,
+      "checksum": "sha256-demo-merge-timeline"
+    }
+  ],
+  "content": [
+    {
+      "id": "product-docs-1",
+      "kind": "article",
+      "slug": "product-overview",
+      "title": "Product Overview",
+      "summary": "Product Overview for teams publishing static content without a traditional backend.",
+      "body": "# Product Overview\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-2",
+      "kind": "page",
+      "slug": "install-and-first-run",
+      "title": "Install and First Run",
+      "summary": "Install and First Run for teams publishing static content without a traditional backend.",
+      "body": "# Install and First Run\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-3",
+      "kind": "article",
+      "slug": "content-model-guide",
+      "title": "Content Model Guide",
+      "summary": "Content Model Guide for teams publishing static content without a traditional backend.",
+      "body": "# Content Model Guide\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "merge-timeline"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-4",
+      "kind": "article",
+      "slug": "backup-and-restore",
+      "title": "Backup and Restore",
+      "summary": "Backup and Restore for teams publishing static content without a traditional backend.",
+      "body": "# Backup and Restore\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "review",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-5",
+      "kind": "article",
+      "slug": "merge-review-workflow",
+      "title": "Merge Review Workflow",
+      "summary": "Merge Review Workflow for teams publishing static content without a traditional backend.",
+      "body": "# Merge Review Workflow\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-6",
+      "kind": "article",
+      "slug": "astro-export-recipe",
+      "title": "Astro Export Recipe",
+      "summary": "Astro Export Recipe for teams publishing static content without a traditional backend.",
+      "body": "# Astro Export Recipe\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "merge-timeline"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-7",
+      "kind": "article",
+      "slug": "accessibility-notes",
+      "title": "Accessibility Notes",
+      "summary": "Accessibility Notes for teams publishing static content without a traditional backend.",
+      "body": "# Accessibility Notes\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "product-docs-8",
+      "kind": "article",
+      "slug": "release-operations",
+      "title": "Release Operations",
+      "summary": "Release Operations for teams publishing static content without a traditional backend.",
+      "body": "# Release Operations\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "review",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    }
+  ]
+}

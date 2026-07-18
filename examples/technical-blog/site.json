@@ -1,0 +1,193 @@
+{
+  "id": "technical-blog",
+  "name": "Technical Blog",
+  "description": "A synthetic technical blog for local-first publishing demos.",
+  "template": "technical-blog",
+  "generatedAt": "2026-07-18T00:00:00.000Z",
+  "tags": [
+    {
+      "id": "local-first",
+      "label": "Local-first",
+      "color": "#2e7e6f"
+    },
+    {
+      "id": "astro",
+      "label": "Astro",
+      "color": "#ed5f4b"
+    },
+    {
+      "id": "docs",
+      "label": "Docs",
+      "color": "#4f6f78"
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "color": "#7f5a3b"
+    }
+  ],
+  "media": [
+    {
+      "id": "hero-cms",
+      "filename": "hero-cms.svg",
+      "alt": "CRDTCraft CMS content workspace",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 1842,
+      "checksum": "sha256-demo-hero-cms"
+    },
+    {
+      "id": "merge-timeline",
+      "filename": "merge-timeline.svg",
+      "alt": "Field-level merge timeline",
+      "mimeType": "image/svg+xml",
+      "sizeBytes": 2110,
+      "checksum": "sha256-demo-merge-timeline"
+    }
+  ],
+  "content": [
+    {
+      "id": "technical-blog-1",
+      "kind": "article",
+      "slug": "edge-notes-for-offline-publishing",
+      "title": "Edge Notes for Offline Publishing",
+      "summary": "Edge Notes for Offline Publishing for teams publishing static content without a traditional backend.",
+      "body": "# Edge Notes for Offline Publishing\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-2",
+      "kind": "page",
+      "slug": "crdt-merge-anatomy",
+      "title": "CRDT Merge Anatomy",
+      "summary": "CRDT Merge Anatomy for teams publishing static content without a traditional backend.",
+      "body": "# CRDT Merge Anatomy\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-3",
+      "kind": "article",
+      "slug": "astro-collections-from-browser-state",
+      "title": "Astro Collections from Browser State",
+      "summary": "Astro Collections from Browser State for teams publishing static content without a traditional backend.",
+      "body": "# Astro Collections from Browser State\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "merge-timeline"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-4",
+      "kind": "article",
+      "slug": "encrypted-backups-in-practice",
+      "title": "Encrypted Backups in Practice",
+      "summary": "Encrypted Backups in Practice for teams publishing static content without a traditional backend.",
+      "body": "# Encrypted Backups in Practice\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "review",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-5",
+      "kind": "article",
+      "slug": "indexeddb-content-modeling",
+      "title": "IndexedDB Content Modeling",
+      "summary": "IndexedDB Content Modeling for teams publishing static content without a traditional backend.",
+      "body": "# IndexedDB Content Modeling\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-6",
+      "kind": "article",
+      "slug": "conflict-review-for-editors",
+      "title": "Conflict Review for Editors",
+      "summary": "Conflict Review for Editors for teams publishing static content without a traditional backend.",
+      "body": "# Conflict Review for Editors\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "merge-timeline"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-7",
+      "kind": "article",
+      "slug": "portable-markdown-pipelines",
+      "title": "Portable Markdown Pipelines",
+      "summary": "Portable Markdown Pipelines for teams publishing static content without a traditional backend.",
+      "body": "# Portable Markdown Pipelines\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "docs",
+        "release"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "published",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    },
+    {
+      "id": "technical-blog-8",
+      "kind": "article",
+      "slug": "no-telemetry-cms-operations",
+      "title": "No Telemetry CMS Operations",
+      "summary": "No Telemetry CMS Operations for teams publishing static content without a traditional backend.",
+      "body": "# No Telemetry CMS Operations\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.",
+      "tags": [
+        "local-first",
+        "astro"
+      ],
+      "mediaIds": [
+        "hero-cms"
+      ],
+      "status": "review",
+      "updatedAt": "2026-07-18T00:00:00.000Z",
+      "sourceSession": "seed"
+    }
+  ]
+}

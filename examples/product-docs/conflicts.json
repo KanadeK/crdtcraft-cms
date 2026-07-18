@@ -1,0 +1,56 @@
+[
+  {
+    "id": "product-docs-title-conflict",
+    "label": "Concurrent title and summary edits",
+    "baseContentId": "product-docs-1",
+    "events": [
+      {
+        "id": "product-docs-a-title",
+        "contentId": "product-docs-1",
+        "field": "title",
+        "value": "Product Overview: field notes",
+        "sessionId": "browser-a",
+        "label": "Browser A refined title",
+        "logicalClock": 1,
+        "timestamp": "2026-07-18T00:01:00.000Z"
+      },
+      {
+        "id": "product-docs-b-summary",
+        "contentId": "product-docs-1",
+        "field": "summary",
+        "value": "A concise merged summary written while offline.",
+        "sessionId": "browser-b",
+        "label": "Browser B rewrote summary",
+        "logicalClock": 1,
+        "timestamp": "2026-07-18T00:01:30.000Z"
+      }
+    ]
+  },
+  {
+    "id": "product-docs-body-conflict",
+    "label": "Same field body edit convergence",
+    "baseContentId": "product-docs-2",
+    "events": [
+      {
+        "id": "product-docs-a-body",
+        "contentId": "product-docs-2",
+        "field": "body",
+        "value": "# Install and First Run\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.\n\nSession A added deployment notes.",
+        "sessionId": "browser-a",
+        "label": "Browser A body edit",
+        "logicalClock": 2,
+        "timestamp": "2026-07-18T00:02:00.000Z"
+      },
+      {
+        "id": "product-docs-b-body",
+        "contentId": "product-docs-2",
+        "field": "body",
+        "value": "# Install and First Run\n\nThis synthetic product-docs entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.\n\nSession B added review notes.",
+        "sessionId": "browser-b",
+        "label": "Browser B body edit",
+        "logicalClock": 3,
+        "timestamp": "2026-07-18T00:02:30.000Z"
+      }
+    ]
+  }
+]

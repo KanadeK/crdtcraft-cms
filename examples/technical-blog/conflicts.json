@@ -1,0 +1,56 @@
+[
+  {
+    "id": "technical-blog-title-conflict",
+    "label": "Concurrent title and summary edits",
+    "baseContentId": "technical-blog-1",
+    "events": [
+      {
+        "id": "technical-blog-a-title",
+        "contentId": "technical-blog-1",
+        "field": "title",
+        "value": "Edge Notes for Offline Publishing: field notes",
+        "sessionId": "browser-a",
+        "label": "Browser A refined title",
+        "logicalClock": 1,
+        "timestamp": "2026-07-18T00:01:00.000Z"
+      },
+      {
+        "id": "technical-blog-b-summary",
+        "contentId": "technical-blog-1",
+        "field": "summary",
+        "value": "A concise merged summary written while offline.",
+        "sessionId": "browser-b",
+        "label": "Browser B rewrote summary",
+        "logicalClock": 1,
+        "timestamp": "2026-07-18T00:01:30.000Z"
+      }
+    ]
+  },
+  {
+    "id": "technical-blog-body-conflict",
+    "label": "Same field body edit convergence",
+    "baseContentId": "technical-blog-2",
+    "events": [
+      {
+        "id": "technical-blog-a-body",
+        "contentId": "technical-blog-2",
+        "field": "body",
+        "value": "# CRDT Merge Anatomy\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.\n\nSession A added deployment notes.",
+        "sessionId": "browser-a",
+        "label": "Browser A body edit",
+        "logicalClock": 2,
+        "timestamp": "2026-07-18T00:02:00.000Z"
+      },
+      {
+        "id": "technical-blog-b-body",
+        "contentId": "technical-blog-2",
+        "field": "body",
+        "value": "# CRDT Merge Anatomy\n\nThis synthetic technical-blog entry demonstrates offline editing, source attribution, and portable Markdown export.\n\n- Edit locally in IndexedDB.\n- Merge deterministic CRDT events.\n- Export content collections for Astro.\n\nSession B added review notes.",
+        "sessionId": "browser-b",
+        "label": "Browser B body edit",
+        "logicalClock": 3,
+        "timestamp": "2026-07-18T00:02:30.000Z"
+      }
+    ]
+  }
+]
