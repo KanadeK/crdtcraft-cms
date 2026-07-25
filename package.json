@@ -42,7 +42,7 @@
     "@types/react-dom": "latest",
     "@vitest/coverage-v8": "latest",
     "adm-zip": "latest",
-    "astro": "^7.1.1",
+    "astro": "^7.1.3",
     "fake-indexeddb": "latest",
     "jsdom": "latest",
     "tsx": "latest",
