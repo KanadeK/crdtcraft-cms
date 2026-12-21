@@ -4,7 +4,7 @@
   "private": false,
   "description": "A local-first static-site CMS with offline editing, CRDT merging, and Markdown/Astro exports.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

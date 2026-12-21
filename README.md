@@ -1,7 +1,7 @@
 # CRDTCraft CMS
 
 [![CI](https://github.com/KanadeK/crdtcraft-cms/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/crdtcraft-cms/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/KanadeK/crdtcraft-cms?include_prereleases=false)](https://github.com/KanadeK/crdtcraft-cms/releases)
 
 CRDTCraft CMS is a local-first static-site CMS: edit content offline in the browser,
@@ -151,4 +151,4 @@ review, field-source timelines, encrypted backup, and portable static-site expor
 
 ## License
 
-MIT
+MITNC-1.0
